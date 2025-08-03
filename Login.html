@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>log-in</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="body1">
+    <div class="container">
+        <div class="from2 sign-in">
+            <form onsubmit="return handleLogin(event)">
+                <h2 class="title1">Login</h2>
+                <div class="input-group">
+                 <input type="text" id="loginUsername" required>
+                 <label>Username</label>
+                </div>
+                <div class="input-group">
+                 <input type="password" id="loginPassword" required>
+                 <label>Password</label>
+                </div>
+                <div class="remeber">
+                    <label><input type="checkbox" id="terms" required>Remember me</label>
+                </div>
+                <button type="submit" class="btn1">Login</button>
+                <div class="signUp-link">
+                    <p>Don't have an account?<a href="SignUp.html" class="signUpBtn-link">Sign-Up</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+    </div>
+    <script src="JS/main.js"></script>
+</body>
+</html>

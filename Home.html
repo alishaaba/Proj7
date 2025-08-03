@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY HOTEL</title>
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- swiper js cdn link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <!-- custom css link -->
+    <link rel="stylesheet" href="CSS/style1.css">
+</head>
+
+<body>
+    <!-- HEADER START -->
+    <header class="header">
+        <a href="#" class="logo"><i class="fas fa-hotel"></i>hotelier</a>
+        <nav class="navbar">
+            <a href="Home.html">home</a>
+            <a href="About.html">about</a>
+            <a href="Room.html">room</a>
+            <a href="Booking.html">Booking</a>
+            <a href="#gallery">gallery</a>
+            <a href="#review">review</a>
+            <a href="#faq">faq</a>
+            <a href="#reservation" class="btn">Book Now</a>
+        </nav>
+        <div id="menu-btn" class="fas fa-bars"></div>
+    </header>
+
+    <!-- Home section start -->
+    <section class="home" id="home">
+        <div class="swiper home-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide" style="background:url(images/home-slide1.jpg) no-repeat;">
+                    <div class="content">
+                        <h3 class="fade-item">LUXURY LIVING</h3>
+                        <h2 class="fade-item">Discover A Brand <br>Luxurious hotel</h2>
+                        <div class="button-group">
+                            <a href="#" class="btn fade-item">OUR ROOM</a>
+                            <a href="#" class="btn btn-outline fade-item">BOOK NOW</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide" style="background:url(images/home-slide2.jpg) no-repeat;">
+                    <div class="content">
+                        <h3 class="fade-item">LUXURY LIVING</h3>
+                        <h2 class="fade-item">Discover A Brand <br>Luxurious hotel</h2>
+                        <div class="button-group">
+                            <a href="#" class="btn fade-item">OUR ROOM</a>
+                            <a href="#" class="btn btn-outline fade-item">BOOK NOW</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide" style="background:url(images/home-slide3.jpg) no-repeat;">
+                    <div class="content">
+                        <h3 class="fade-item">LUXURY LIVING</h3>
+                        <h2 class="fade-item">Discover A Brand <br>Luxurious hotel</h2>
+                        <div class="button-group">
+                            <a href="#" class="btn fade-item">OUR ROOM</a>
+                            <a href="#" class="btn btn-outline fade-item">BOOK NOW</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="availability">
+            <form action="">
+                <div class="box">
+                    <p>check in <span>*</span></p>
+                    <input type="date" name="" class="input" required>
+                </div>
+                <div class="box">
+                    <p>adults <span>*</span></p>
+                    <select name="adults" id="" class="input" required>
+                        <option value="">Select adults</option>
+                        <option value="1">1 adults</option>
+                        <option value="2">2 adults</option>
+                        <option value="3">3 adults</option>
+                        <option value="4">4 adults</option>
+                        <option value="5">5 adults</option>
+                        <option value="6">6 adults</option>
+                    </select>
+                </div>
+                <div class="box">
+                    <p>children <span>*</span></p>
+                    <select name="child" id="" class="input" required>
+                        <option value="">Select children</option>
+                        <option value="0">0 children</option>
+                        <option value="1">1 child</option>
+                        <option value="2">2 children</option>
+                        <option value="3">3 children</option>
+                    </select>
+                </div>
+                <div class="box">
+                    <p>rooms <span>*</span></p>
+                    <select name="rooms" id="" class="input" required>
+                        <option value="">Select room</option>
+                        <option value="1">1 room</option>
+                        <option value="2">2 rooms</option>
+                        <option value="3">3 rooms</option>
+                        <option value="4">4 rooms</option>
+                    </select>
+                </div>
+                <div class="box">
+                    <input type="submit" value="check availability" class="btn">
+                </div>
+            </form>
+        </section>
+    </div>
+ <footer>
+     <div class="footer-content">
+<div class="footer-div1">
+    <h2 class="footer-h2">Hotelier</h2>
+    <p class="footer-p">Experience Luxury And Comfort At its finest. subscirbe to our newsletter for exclusive offers and updates</p>
+<input type="email" class="footer-input" placeholder="enter your email">
+<button class="footer-btn">Subscribe</button>
+</div>
+<div class="footer-div1">
+<h2 class="footer-h2">Contact info</h2>
+<span><i class="fas fa-phone-volume"></i> &nbsp; +123-852-4565</span>
+<span><i class="fas fa-phone-volume"></i> &nbsp; +123-852-4565</span>
+<span><i class="fas fa-envelope"></i> &nbsp; Hotelier@Gmail.Com</span>
+<span><i class="fas fa-map-marker-alt"></i> &nbsp; Egypt,Assuit</span>
+<div class="footer-icon">
+<i class="fab fa-facebook-f"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-linkedin-in"></i>
+</div>
+</div>
+<div class="footer-div1">
+<h2 class="footer-h2">Quick Links</h2>
+<ul class="footer-ul">
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Home</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  About</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Rooms</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Gallery</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Facilites</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;   Contact Us</li>
+</ul>
+</div>
+<div class="footer-div1">
+<h2 class="footer-h2">Extra links</h2>
+<ul class="footer-ul">
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Privacy Policy</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Terms of Use</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  FAQ</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Careers</li>
+    <li><i class="fas fa-arrow-right"></i>&nbsp;  Testimonials</li>
+</div>
+     </div>   
+    
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+        const username = localStorage.getItem("username");
+const welcome = localStorage.getItem("welcome");
+
+if (username && welcome === "true") {
+    alert("Welcome, " + username + "!");
+    localStorage.setItem("welcome", "false");
+}
+    </script>
+    <script src="JS/main1.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Booking</title>
+  <link rel="stylesheet" href="CSS/style2.css"/>
+</head>
+<body>
+
+  <h1>Hotel Booking</h1>
+
+  <div class="booking-wrapper">
+
+    <div class="container">
+      <!-- <div class="image">
+        <img src="images/home-slide1.jpg" alt="logo"/>
+        <img src="images/about.jpg" class="logo" alt="logo"/>
+        <img src="images/home-slide2.jpg" alt="logo"/>
+      </div> -->
+
+      <form id="bookingForm" onsubmit="handleBooking(event)">
+        <div class="form">
+          <input type="text" placeholder="First Name" name="firstName" id="firstName" required>
+          <input type="text" placeholder="Last Name" name="lastName" id="lastName" required>
+          <input type="email" placeholder="E-mail" name="email" id="email" required>
+        </div>
+
+        <div class="form">
+          <select name="roomType" id="select" required>
+            <option value="">Please Select</option>
+            <option value="single">Single</option>
+            <option value="double">Double</option>
+            <option value="suite">Suite</option>
+          </select>
+          <input type="number" placeholder="Number of Guests" name="guests" min="1" id="num" required>
+        </div>
+
+        <div class="form">
+          <label>Arrival Date & Time:</label>
+          <input type="date" name="arrivalDate" id="rdate" required>
+          <input type="time" name="arrivalTime" id="rtime" required>
+        </div>
+
+        <div class="form">
+          <label>Departure Date:</label>
+          <input type="date" name="Departure" id="ddate" required>
+        </div>
+
+        <div class="form">
+          <textarea name="requests" placeholder="Special Requests" rows="2" id="text"></textarea>
+        </div>
+
+        <div class="form">
+          <label>
+            <input type="radio" name="pickup" value="yes" id="ok" required>
+            I agree to the terms and conditions
+          </label>
+        </div>
+
+        <div class="submit">
+          <button type="submit" onclick="saveData()" id="btn">Book Now</button>
+        </div>
+      </form>
+    </div>
+    <div class="cards-wrapper">
+      <h3>◼️ Room Booking Request Details:</h3>
+      <div id="list"></div>
+    </div>
+  </div>
+
+  <script src="JS/main2.js"></script>
+</body>
+</html>
